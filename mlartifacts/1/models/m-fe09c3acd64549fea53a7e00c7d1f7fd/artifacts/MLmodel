@@ -1,0 +1,37 @@
+artifact_path: mlflow-artifacts:/1/models/m-fe09c3acd64549fea53a7e00c7d1f7fd/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.14.4
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.8.0
+    skops_trusted_types: null
+is_signature_from_type_hint: false
+mlflow_version: 3.12.0
+model_id: m-fe09c3acd64549fea53a7e00c7d1f7fd
+model_size_bytes: 2002
+model_uuid: m-fe09c3acd64549fea53a7e00c7d1f7fd
+prompts: null
+run_id: d77e0b5201494d3e824eabed744dc0f2
+saved_input_example_info:
+  artifact_path: input_example.json
+  pandas_orient: split
+  serving_input_path: serving_input_example.json
+  type: dataframe
+signature:
+  inputs: '[{"type": "long", "name": "gender", "required": true}, {"type": "long",
+    "name": "age", "required": true}, {"type": "long", "name": "annual_income_k$",
+    "required": true}, {"type": "long", "name": "spending_score_1_100", "required":
+    true}]'
+  outputs: '[{"type": "long", "required": true}]'
+  params: null
+type_hint_from_example: false
+utc_time_created: '2026-05-25 20:23:32.580926'
